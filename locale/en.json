@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hello DSH badge",
+    "description": "Shows a small badge in the status row just below the message composer once a session is open (a blank home shows nothing), confirming at a glance that the plugin is loaded. This is a minimal example bundle: the Client module registers one slot entry and translates its own copy, while the Host module stays empty. Decoration only: it reads no session content, makes no model requests, and disabling the plugin removes the badge. Take it as a starting point for your own plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}

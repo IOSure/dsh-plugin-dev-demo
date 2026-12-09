@@ -1,0 +1,6 @@
+# A bundle patch is a list of Loader patch entries. `insert` adds plugin rows;
+# each row's `name` is the package that provides the plugin, and `id` names the
+# row (unique across the profile).
+- insert:
+    - id: dsh-plugin-dev-demo
+      name: '@local/dsh-plugin-dev-demo'
