@@ -40,3 +40,7 @@
 
 - 只是装饰：不读写会话内容，也不发起模型请求。
 - 手写 `client.js` 直接使用 `window.__ModuleLoader__.load`；若改用 TypeScript/JSX，需要自备构建产出同样格式的产物。
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。

@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "A minimal DeepSeek Harness plugin: a status badge under the message composer.",
   "exports": {
     ".": "./index.js",
